@@ -1,0 +1,6 @@
+{
+  "name": "warehouse-robot-problem",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node starter/test.js 4" }
+}
