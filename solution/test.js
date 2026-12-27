@@ -76,6 +76,7 @@ const stages = {
     'an unreachable parcel': () => assert.strictEqual(collectAll(floor('S*#*')), -1),
     'conveyors make the order matter': () =>
       assert.strictEqual(collectAll(floor('*.S>*', '.....')), 6),
+    'nearest parcel first is not enough': () => assert.strictEqual(collectAll(floor('*.S*....*')), 10),
     '200 by 200 with 12 parcels in under 2 seconds': () => {
       const text = bigFloor(200, 12);
       const started = Date.now();
